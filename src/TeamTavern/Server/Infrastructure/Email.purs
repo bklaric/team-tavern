@@ -118,10 +118,11 @@ plain origin email =
         then "\n\n--\nChoose which emails you get: " <> origin <> unsubscribePath <> "\n"
         else "\n"
 
--- The one sender the IAM user's policy lets it send as.
+-- The one sender the IAM user's policy lets it send as, under the site's name,
+-- which mail clients show instead of the address.
 message :: String -> Email -> SendEmailParams
 message origin email =
-    { fromEmailAddress: "admin@teamtavern.net"
+    { fromEmailAddress: "TeamTavern <admin@teamtavern.net>"
     , toAddresses: [ email.to ]
     , subject: email.subject
     , html: html origin email
