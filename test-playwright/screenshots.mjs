@@ -264,6 +264,8 @@ const scenes = [
         "counter-strike-2-ranked-with-friends",
         "league-of-legends-clash",
         "valorant-premier",
+        "apex-legends-ranked-with-friends",
+        "dota-2-ranked-with-friends",
     ].map(slug => ({
         name: `guide-${slug}`, run: async (page, shot) => {
             // The covers are lazy, and those below the window never load on their own, so

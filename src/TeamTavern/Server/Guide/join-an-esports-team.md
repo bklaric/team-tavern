@@ -143,6 +143,8 @@ Most players start in ranked, where a duo queues Solo/Duo within Riot's rank lim
 
 <img class="guide-cover" src="/images/games/400/dota-2.webp" alt="" width="400" height="600" loading="lazy"> The Battle Cup is Dota 2's weekly tournament for teams of five: eight-team brackets, each at one tier, every Saturday evening in each of five divisions. It's [free for Dota Plus members](https://www.dota2.com/plus), and every other player needs a $0.99 ticket of their own. A team plays at its highest player's tier, and its roster can't change once it has entered. [How the Dota 2 Battle Cup works, and how to find a team for it](/guides/dota-2-battle-cup) gives each division's start time, the tiers and how to fill a five. Dota 2 posts on TeamTavern have "Battle Cup" as an answer to "Looking for", so a group that wants a Battle Cup fifth can say so.
 
+Most fives start in ranked, which takes parties of one to five as long as their MMRs aren't too far apart. [Dota 2 team size, party size and playing ranked with friends](/guides/dota-2-ranked-with-friends) covers who can queue together and how to find a party in range.
+
 [Dota 2 players and groups on TeamTavern](/games/dota-2)
 
 ### Deadlock: community leagues
@@ -172,6 +174,8 @@ Most players start in ranked, where a duo queues Solo/Duo within Riot's rank lim
 ### Apex Legends
 
 <img class="guide-cover" src="/images/games/400/apex-legends.webp" alt="" width="400" height="600" loading="lazy"> Apex teams are trios. The [ALGS Challenger Circuit](https://algs.ea.com/en/season-overview) is the open way in: entry is open, and each of its tournaments takes up to 1,280 teams per region. In the year's first split the Circuit leads to the Pro League Qualifier, and in the second to the Last Chance Qualifier. The [Pro League](https://algs.ea.com/en/news/algs-split-2-pro-league) itself has 30 teams per region.
+
+Most trios start in Ranked, where a premade of two or three must be within two tiers and is matched at its best player's rank. [Apex Legends squad size, party size and playing ranked with friends](/guides/apex-legends-ranked-with-friends) covers who can queue together and how to find a squad in range.
 
 [Apex Legends players and groups on TeamTavern](/games/apex-legends)
 

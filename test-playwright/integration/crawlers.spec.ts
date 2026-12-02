@@ -34,6 +34,8 @@ const guidePaths = [
     "/guides/counter-strike-2-ranked-with-friends",
     "/guides/league-of-legends-clash",
     "/guides/valorant-premier",
+    "/guides/apex-legends-ranked-with-friends",
+    "/guides/dota-2-ranked-with-friends",
 ];
 
 // Neither robots nor the sitemap is a page, so Caddy answers a bot with the file itself

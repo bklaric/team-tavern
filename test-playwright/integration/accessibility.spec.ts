@@ -70,6 +70,8 @@ for (const [device, viewport] of [["desktop", { width: 1280, height: 800 }], ["p
                 "/guides/counter-strike-2-ranked-with-friends",
                 "/guides/league-of-legends-clash",
                 "/guides/valorant-premier",
+                "/guides/apex-legends-ranked-with-friends",
+                "/guides/dota-2-ranked-with-friends",
             ]) {
                 await page.goto(guide);
                 await expect(page.getByRole("table")).toBeVisible();

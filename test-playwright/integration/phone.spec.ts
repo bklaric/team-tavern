@@ -133,6 +133,8 @@ test.describe("on a phone", () => {
             "counter-strike-2-ranked-with-friends",
             "league-of-legends-clash",
             "valorant-premier",
+            "apex-legends-ranked-with-friends",
+            "dota-2-ranked-with-friends",
         ]) {
             await page.goto(`/guides/${guide}`);
             await expect(page.getByRole("table")).toBeVisible();

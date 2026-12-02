@@ -396,6 +396,50 @@ test("the CS2 ranked guide leads to the Counter-Strike 2 section of the guide to
     await expect(page.getByRole("heading", { name: "Counter-Strike 2", level: 3 })).toBeInViewport();
 });
 
+test("the guide to joining a team leads to the Apex ranked guide, and that to its game's feed", async ({ page }) => {
+    const apexHeading = "Apex Legends squad size, party size and playing ranked with friends";
+    await page.goto(guidePath);
+    await expect(page.getByRole("heading", { name: guideHeading, level: 1 })).toBeVisible();
+
+    await page.getByRole("link", { name: apexHeading }).click();
+
+    await expectPage(page, "/guides/apex-legends-ranked-with-friends");
+    await expect(page.getByRole("heading", { name: apexHeading, level: 1 })).toBeVisible();
+    await expect(page.getByRole("table")).toContainText("Platinum to Master and Predator");
+
+    await page.getByRole("link", { name: "Apex Legends players and groups on TeamTavern" }).last().click();
+
+    await expectPage(page, "/games/apex-legends");
+    await expect(page.getByRole("heading", { name: "Apex Legends", level: 1 })).toBeVisible();
+});
+
+test("the guide to joining a team leads to the Dota 2 ranked guide, and that to its game's feed", async ({ page }) => {
+    const dotaHeading = "Dota 2 team size, party size and playing ranked with friends";
+    await page.goto(guidePath);
+    await expect(page.getByRole("heading", { name: guideHeading, level: 1 })).toBeVisible();
+
+    await page.getByRole("link", { name: dotaHeading }).click();
+
+    await expectPage(page, "/guides/dota-2-ranked-with-friends");
+    await expect(page.getByRole("heading", { name: dotaHeading, level: 1 })).toBeVisible();
+    await expect(page.getByRole("table")).toContainText("too far apart to participate in ranked matchmaking");
+
+    await page.getByRole("link", { name: "Dota 2 players and groups on TeamTavern" }).last().click();
+
+    await expectPage(page, "/games/dota-2");
+    await expect(page.getByRole("heading", { name: "Dota 2", level: 1 })).toBeVisible();
+});
+
+test("the Dota 2 ranked guide leads to the Battle Cup guide", async ({ page }) => {
+    await page.goto("/guides/dota-2-ranked-with-friends");
+    await expect(page.getByRole("heading", { name: "Dota 2 team size, party size and playing ranked with friends", level: 1 })).toBeVisible();
+
+    await page.getByRole("link", { name: "How the Dota 2 Battle Cup works, and how to find a team for it" }).click();
+
+    await expectPage(page, "/guides/dota-2-battle-cup");
+    await expect(page.getByRole("heading", { name: "How the Dota 2 Battle Cup works, and how to find a team for it", level: 1 })).toBeVisible();
+});
+
 test("the guide to joining a team leads to the FNCS guide, and that to its game's feed", async ({ page }) => {
     const fncsHeading = "FNCS 2027 is Trios: how to find a trio and qualify";
     await page.goto(guidePath);
