@@ -5,11 +5,15 @@ import Prelude
 import Data.Array (sortBy)
 import TeamTavern.Routes.Guide.ViewGuide (GuideGame)
 
+foreign import apexLegendsRankedWithFriendsText :: String
+
 foreign import counterStrike2RankedWithFriendsText :: String
 
 foreign import deadlockRankedWithFriendsText :: String
 
 foreign import dota2BattleCupText :: String
+
+foreign import dota2RankedWithFriendsText :: String
 
 foreign import fncsTeamText :: String
 
@@ -66,7 +70,7 @@ guides = sortBy (flip $ comparing _.updated)
       , description: "Most esports teams are amateur five-stacks playing Premier, Clash, ESEA or Siege Cup. "
             <> "Here's what each game asks of your account, what teams look for, and where to find one."
       , published: "2026-09-29"
-      , updated: "2026-11-16"
+      , updated: "2026-12-02"
       , games: []
       , html: markdownToHtml joinAnEsportsTeamText
       }
@@ -232,5 +236,25 @@ guides = sortBy (flip $ comparing _.updated)
       , updated: "2026-11-16"
       , games: [ { handle: "valorant", title: "Valorant" } ]
       , html: markdownToHtml valorantPremierText
+      }
+    , { slug: "apex-legends-ranked-with-friends"
+      , heading: "Apex Legends squad size, party size and playing ranked with friends"
+      , title: "Apex ranked with friends: rank difference, party size and solo queue"
+      , description: "Apex Ranked is trios. A premade must be within two tiers and plays at its best player's RP, "
+            <> "and Diamonds can party again: who can queue together, and how to find a squad in range."
+      , published: "2026-12-02"
+      , updated: "2026-12-02"
+      , games: [ { handle: "apex-legends", title: "Apex Legends" } ]
+      , html: markdownToHtml apexLegendsRankedWithFriendsText
+      }
+    , { slug: "dota-2-ranked-with-friends"
+      , heading: "Dota 2 team size, party size and playing ranked with friends"
+      , title: "Dota 2 ranked with friends: party MMR gap, party size and Immortal parties"
+      , description: "Dota 2 Ranked takes parties of one to five, and the last MMR limit Valve published is 2,800. "
+            <> "What Valve has said about the gap, who can't party with whom, and what every player needs first."
+      , published: "2026-12-02"
+      , updated: "2026-12-02"
+      , games: [ { handle: "dota-2", title: "Dota 2" } ]
+      , html: markdownToHtml dota2RankedWithFriendsText
       }
     ]

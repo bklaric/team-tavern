@@ -1,9 +1,11 @@
 // purs copies only this file into output/, so each guide is imported from where
 // it sits in src/; bundle.ps1 has esbuild load .md files as text.
 import { marked } from "marked";
+import apexLegendsRankedWithFriends from "../../src/TeamTavern/Server/Guide/apex-legends-ranked-with-friends.md";
 import counterStrike2RankedWithFriends from "../../src/TeamTavern/Server/Guide/counter-strike-2-ranked-with-friends.md";
 import deadlockRankedWithFriends from "../../src/TeamTavern/Server/Guide/deadlock-ranked-with-friends.md";
 import dota2BattleCup from "../../src/TeamTavern/Server/Guide/dota-2-battle-cup.md";
+import dota2RankedWithFriends from "../../src/TeamTavern/Server/Guide/dota-2-ranked-with-friends.md";
 import fncsTeam from "../../src/TeamTavern/Server/Guide/fncs-team.md";
 import joinAnEsportsTeam from "../../src/TeamTavern/Server/Guide/join-an-esports-team.md";
 import leagueOfLegendsClash from "../../src/TeamTavern/Server/Guide/league-of-legends-clash.md";
@@ -19,11 +21,15 @@ import theFinalsRankedWithFriends from "../../src/TeamTavern/Server/Guide/the-fi
 import valorantPremier from "../../src/TeamTavern/Server/Guide/valorant-premier.md";
 import valorantRankedWithFriends from "../../src/TeamTavern/Server/Guide/valorant-ranked-with-friends.md";
 
+export const apexLegendsRankedWithFriendsText = apexLegendsRankedWithFriends;
+
 export const counterStrike2RankedWithFriendsText = counterStrike2RankedWithFriends;
 
 export const deadlockRankedWithFriendsText = deadlockRankedWithFriends;
 
 export const dota2BattleCupText = dota2BattleCup;
+
+export const dota2RankedWithFriendsText = dota2RankedWithFriends;
 
 export const fncsTeamText = fncsTeam;
 
