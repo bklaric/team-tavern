@@ -192,3 +192,6 @@ if ($buildServer) {
     Copy-Item stacks/base.Caddyfile $distDir
     Copy-Item "stacks/$environment.Caddyfile" "$distDir/Caddyfile"
 }
+
+# Assert-Success leaves $LASTEXITCODE empty, which deploy.ps1 would read as a failed build.
+exit 0
