@@ -12,6 +12,8 @@
 #   releases/<id>/     one unpacked dist/<environment> per deploy; the newest five are kept.
 #   releases/current   a link to the release that is up. Its REVISION names the commit it was built
 #                      from on the first line, then the commit of each local spago dependency.
+#   logs/<name>/       every container's log, saved before a deploy recreates the containers
+#                      (before-<id>) and when a deploy's new release fails (failed-<id>).
 #
 # Migrations are applied by hand. When TablesCurrent.sql has changed since the release that is up,
 # apply the migration on the server, then deploy with -schemaApplied. The same switch goes ahead
@@ -201,10 +203,29 @@ Assert-Success "Uploading the release"
 
 ### Activate ###
 
+# Recreating a container deletes its log, so each container's log is saved first, under
+# ~/team-tavern/logs, which pruning leaves alone.
+function Save-Logs([string] $name) {
+    $save = 'mkdir -p team-tavern/logs/' + $name + ' && for c in $(docker compose -p teamtavern ps -aq); do docker logs --timestamps $c > team-tavern/logs/' + $name + '/$(docker inspect --format ''{{.Name}}'' $c | tr -d /).log 2>&1 || exit 1; done'
+    # Whatever ssh prints goes to the console, not into the function's result.
+    ssh $server $save | Out-Host
+    return $LASTEXITCODE -eq 0
+}
+
+if (-not (Save-Logs "before-$id")) {
+    Fail "Saving the containers' logs failed, so the stack was left as it was."
+}
+Write-Output "Saved the containers' logs to ~/team-tavern/logs/before-$id."
+
 # From here on a failure can leave the stack half on the new release, so every way out says how
-# to get back.
+# to get back, once the new release's logs are saved for finding out why.
 function Fail-WithRollback([string] $message) {
     Write-Output $message
+    if (Save-Logs "failed-$id") {
+        Write-Output "Saved the containers' logs to ~/team-tavern/logs/failed-$id."
+    } else {
+        Write-Output "Saving the containers' logs failed."
+    }
     if ($previousRelease) {
         Write-Output "To roll back to ${previousRelease}:"
         Write-Output "  ssh $server ""cd team-tavern/releases && docker compose -f $previousRelease/docker-compose.yml up -d --remove-orphans --force-recreate && ln -sfn $previousRelease current"""

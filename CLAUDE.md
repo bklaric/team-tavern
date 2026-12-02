@@ -335,6 +335,7 @@ A server holds no checkout. Everything lives under `~/team-tavern`:
 | `releases/<id>/`                  | one unpacked `dist/<environment>` per deploy, `<date>-<time>-<short sha>` |
 | `releases/current`                | a link to the release that is up |
 | `backup.log`                      | what each night's backup wrote |
+| `logs/<name>/`                    | each container's log, saved by a deploy: `before-<id>` before it recreates the containers, `failed-<id>` when the new release fails |
 
 The `.env` sets every variable `stacks/server.docker-compose.yml` requires,
 `${NAME:?}`: the database's name and credentials, the real AWS key pair, Steam
@@ -367,7 +368,9 @@ It runs these steps in order and stops at the first that fails:
    are gone from the server too. It links the release's `.env` and copies in
    the script and stylesheet the release that is up names, so a page that
    loaded the old index just before the switch still gets them.
-6. Runs `docker compose -f <id>/docker-compose.yml up -d --remove-orphans --force-recreate`.
+6. Saves every container's log to `logs/before-<id>`, since recreating a
+   container deletes its log, and stops there if it can't. Then runs
+   `docker compose -f <id>/docker-compose.yml up -d --remove-orphans --force-recreate`.
    The files are bind-mounted, so the containers are recreated to pick them
    up. Compose is given the release's real path rather than `current`, because
    it resolves the `../../prod` mounts against that path.
@@ -375,13 +378,16 @@ It runs these steps in order and stops at the first that fails:
 8. Waits up to two minutes, since the node container installs its packages on
    every start, for `GET /` and `GET /api/games` to answer 200 through Caddy.
    Then it lets the stack run for 15 seconds and requires every container to
-   be running with no restarts. From step 6 on, every failure prints the
-   command that brings back the release that was up.
+   be running with no restarts. Once the containers are recreated, every
+   failure saves their logs to `logs/failed-<id>` and prints the command that
+   brings back the release that was up.
 9. Prunes the old releases, keeping the newest five and the one that was up
    before. This runs only after a healthy deploy, so a failed one never
    deletes the release it says to roll back to.
 
-To roll back, bring up an earlier release:
+To roll back, bring up an earlier release. That recreates the containers and
+deletes their logs, so save what explains the failure first, with
+`docker logs --timestamps` on each container:
 
 ```bash
 ssh user@host "cd team-tavern/releases && docker compose -f <id>/docker-compose.yml up -d --remove-orphans --force-recreate && ln -sfn <id> current"
