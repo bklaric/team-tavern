@@ -1,0 +1,53 @@
+/* A partner's card at the top of a feed, labelled as theirs. A card's own body
+   carries a logo above its title, paragraphs and one link. */
+
+.featured {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--space-3);
+    padding: var(--space-5);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-card);
+    background: var(--raised);
+}
+
+.featured-top {
+    display: flex;
+    align-items: center;
+    gap: var(--space-3);
+    align-self: stretch;
+}
+
+.featured-logo {
+    display: block;
+    max-width: 100%;
+    height: 22px;
+    width: auto;
+}
+
+.featured-label {
+    margin-left: auto;
+    padding: 0 6px;
+    border: 1px solid var(--input-border);
+    border-radius: var(--radius-small);
+    color: var(--text-muted);
+    font-size: var(--size-12);
+    font-weight: 500;
+    line-height: 18px;
+    white-space: nowrap;
+}
+
+.featured-note {
+    color: var(--text-muted);
+}
+
+.featured .button {
+    margin-top: var(--space-1);
+}
+
+@media (max-width: 639px) {
+    .featured .button {
+        width: 100%;
+    }
+}

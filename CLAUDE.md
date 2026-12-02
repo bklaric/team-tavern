@@ -651,6 +651,13 @@ says `X-Robots-Tag: noindex, nofollow`, so staging stays out of search.
   wider, and `Ads.scss` keeps room by the same widths. Every unit goes
   through the `self.__VM` queue, which `Ads.js` creates when no ad script
   has, since the prerender shell loads none.
+- A partner's event or offer is a featured card at the top of one game's
+  feed, above the posts, labelled and with its link `rel="sponsored"`. Each
+  card is written as Halogen HTML in `Client/Components/Featured.purs` with
+  its game and its UTC start and end, so a new card takes a deploy, and each
+  shows only between the two, by the browser's clock. Its images
+  are in `Client/Static/Images/Featured/`. `feed.spec.ts` sets the browser's
+  clock to check a card, and a card that has ended is deleted with its test.
 - A list that refetches while the page is open carries `aria-busy`, true from
   a request until the latest one answers, and specs wait for it to settle
   before acting on the list, as `feed.spec.ts` does.
@@ -680,7 +687,8 @@ says `X-Robots-Tag: noindex, nofollow`, so staging stays out of search.
   bundle. Classes are plain kebab-case strings, named as the prototype names
   them, applied with `HS.class_`.
 - `Client/Static/` (the two index files, the favicon and `logo-512.png`, the
-  Inter fonts with their `inter.css`, the game covers and ads.txt) is
+  Inter fonts with their `inter.css`, the game covers, the featured cards'
+  images and ads.txt) is
   copied as it is by `bundle.ps1`, the covers through `build-covers.mjs`;
   adding a file or directory there means adding it to that script's list.
 

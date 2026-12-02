@@ -120,6 +120,9 @@ if ($buildClient) {
     node build-covers.mjs "$static/Images/Games" "$clientDir/images/games"
     Assert-Success "Building the covers"
 
+    New-Item -ItemType Directory -Path "$clientDir/images/featured" | Out-Null
+    Copy-Item "$static/Images/Featured/*" "$clientDir/images/featured"
+
     # The script and the stylesheet are named anew on every build, so a browser can keep them for
     # good and still never runs an old build after a deploy.
     $discriminator = [Guid]::NewGuid().ToString("N").Substring(0, 16)

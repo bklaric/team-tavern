@@ -33,6 +33,7 @@ import TeamTavern.Client.Components.Button (Size(..), Weight(..), button)
 import TeamTavern.Client.Components.Card (Place(..), Viewer, card, postName, postPath, tierOf, typeIcon)
 import TeamTavern.Client.Components.ContactPanel (contactPanel, markMessaged, takeContactParam, useContactPanel)
 import TeamTavern.Client.Components.Divider (divider, tierHeading)
+import TeamTavern.Client.Components.Featured (featured)
 import TeamTavern.Client.Components.Overlay (Presentation(..), useOverlay)
 import TeamTavern.Client.Components.Toast (toasts, useToast)
 import TeamTavern.Client.Components.UsePhone (usePhone)
@@ -546,7 +547,7 @@ component = Hooks.component \_ { handle, restore, cache } -> Hooks.do
                 }
             fields = barFields game lists description.type
             in
-            HH.div [ HS.class_ "feed-page" ]
+            HH.div [ HS.class_ "feed-page" ] $
             [ HH.div [ HS.class_ "feed-header" ]
                 [ HH.img [ HS.class_ "feed-cover", HP.src $ smallCoverPath game.handle, HP.alt "" ]
                 , HH.div_
@@ -586,7 +587,10 @@ component = Hooks.component \_ { handle, restore, cache } -> Hooks.do
                 Just text -> prompt Icons.refreshCw true { text, action: Nothing }
                 Nothing -> publishPrompt game
             , segmentButtons
-            , case state.feed, state.viewer of
+            ]
+            <> maybe [] (\{ now: now' } -> featured now' handle) state.viewer
+            <>
+            [ case state.feed, state.viewer of
                 Nothing, _ | state.failed -> HH.p_ [ HH.text "There has been an error loading the posts." ]
                 feed', viewer ->
                     HH.div [ HS.class_ "feed", HPA.busy $ show state.busy ] $

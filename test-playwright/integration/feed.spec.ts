@@ -366,3 +366,42 @@ test.describe("a group that wants an in-game leader", () => {
         await expect(group.locator(".fact-miss")).toHaveCount(0);
     });
 });
+
+// Contestor's Valorant Open II has the top of Valorant's feed from December 2 until its
+// results, at 11:59 pm EST on December 5. The browser's clock is set to each time, so the
+// card is checked whatever the day the suite runs.
+test.describe("a featured card", () => {
+    const featured = (page: Page) => page.getByRole("region", { name: "Valorant Open II" });
+
+    test("sits above the posts, labelled, with the partner's logo and link", async ({ page }) => {
+        await page.clock.setFixedTime(new Date("2026-12-06T04:58:00Z"));
+        await page.goto(feedPath);
+
+        const card = featured(page);
+        await expect(card).toBeVisible();
+        await expect(page.locator(".featured + .feed")).toHaveCount(1);
+        await expect(card.getByText("Event", { exact: true })).toBeVisible();
+        const logo = card.getByRole("img", { name: "Contestor" });
+        await expect.poll(() => logo.evaluate((image: HTMLImageElement) => image.complete && image.naturalWidth > 0))
+            .toBe(true);
+        const link = card.getByRole("link", { name: "Register on Contestor" });
+        await expect(link).toHaveAttribute("href", "https://contestor.gg/valorant-open");
+        await expect(link).toHaveAttribute("rel", "sponsored noopener");
+    });
+
+    for (const [when, time] of [["before it starts", "2026-12-01T23:59:00Z"], ["once it ends", "2026-12-06T04:59:00Z"]]) {
+        test(`is gone ${when}`, async ({ page }) => {
+            await page.clock.setFixedTime(new Date(time));
+            await page.goto(feedPath);
+            await expectSettled(page);
+            await expect(page.locator(".featured")).toHaveCount(0);
+        });
+    }
+
+    test("shows on its own game's feed only", async ({ page }) => {
+        await page.clock.setFixedTime(new Date("2026-12-04T12:00:00Z"));
+        await page.goto("/games/dota-2");
+        await expectSettled(page);
+        await expect(page.locator(".featured")).toHaveCount(0);
+    });
+});
