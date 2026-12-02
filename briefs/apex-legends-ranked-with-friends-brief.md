@@ -1,41 +1,47 @@
 # Content Brief: Apex Legends party size and playing ranked with friends
 
-The sixteenth game guide, and the first for Apex Legends. It is a spoke of [join-an-esports-team-brief.md](join-an-esports-team-brief.md), like the other ranked briefs. It covers what decides whether friends can queue Apex's Ranked together:
+A game guide, the first for Apex Legends. It is a spoke of [join-an-esports-team-brief.md](join-an-esports-team-brief.md), like the other ranked briefs. It covers what decides whether friends can queue Apex's Ranked together:
 
 - squad size: Ranked is trios, a premade is two or three, and the game fills the rest
 - what a player needs first: Account Level 20
 - the party rule: every premade squadmate within two tiers, and what that allows from each tier
-- how the game matches a premade: by its highest player's RP, and what that does to entry cost
-- the 2026 tests (one tier, solo queue for Diamond and up) and that neither was kept
-- separate ranks per platform, crossplay, and a console player in a PC player's party
+- how the game matches a premade: at its highest player's RP, and what that does to a lower friend's entry cost
+- the 2026 tests (one tier, solo queue for Diamond and up), dated, and that neither was kept
+- separate ranks per platform, and crossplay
 - splits and resets, which move a squad's ranks apart and back
 - partying with cheaters
 
 Apex Legends is already on the site, so the guide goes out once it's written, and the join guide then links here.
 
-Prepared 2026-11-28. Evidence comes from:
+**When to write it.** GUIDES.md says to wait for Season 32's notes, and the recheck on 2026-12-02 supports that. Season 32 ("early 2027") replaces Rookie with Iron and adds Emerald and Grandmaster, so the guide's one table changes with it, and EA hasn't said whether the premade rule changes with the Open and Pro-Am leagues. Meanwhile the pages that rank today already give the two-tier rule correctly (see Why this topic). Written now, the guide adds little and needs rewriting within weeks; written on Season 32's notes, it answers questions nobody has answered yet. Keep this brief, and recheck its facts against Season 32's notes before writing.
 
-- Google autocomplete for 15 Apex seeds, fetched from `suggestqueries.google.com` with `hl=en&gl=us`
-- EA Help's [How Apex Legends Ranked works](https://help.ea.com/en/articles/apex-legends/ranked/) ("Updated 3 weeks ago" on 2026-11-28, so early November), [game modes](https://help.ea.com/en/articles/apex-legends/game-modes/), [cross-play](https://help.ea.com/en/articles/apex-legends/add-friends-cross-play/), [Cross Progression](https://help.ea.com/en/articles/apex-legends/cross-progression/) and [play by the rules](https://help.ea.com/en/articles/apex-legends/play-by-the-rules/), read with curl on 2026-11-28 (WebFetch got 503s from help.ea.com; curl with a browser user agent got 200s)
-- EA's news posts on Ranked and matchmaking from November 2025 to November 2026 (list under Facts), read in full with curl and every quote below checked against the full text. Chromium gets a 502 from ea.com through this environment's proxy, while curl with a browser user agent gets the page. forums.ea.com puts up a bot-verification page even in Chromium, but every forum post the brief needs also has an ea.com copy.
-- the top search results for "apex legends ranked party restrictions rank difference", for what other pages say
-- GUIDES.md was not available to this session, so there is no Search Console evidence for Apex here. Check it before the guide is written.
+Prepared 2026-11-28 in a cloud session; rechecked and rewritten 2026-12-02 on the user's computer. Evidence comes from:
+
+- Google autocomplete for 21 Apex seeds, by `suggest-apex.mjs` in the planning scripts' folder (the same endpoint and parameters as the other briefs: `client=firefox&hl=en&gl=us`), 2026-12-02
+- Search Console, September to November 2026: only LFG and team-finder queries reach the Apex feed ("apex lfg", "apex legends lfg", "apex team finder", "ranked apex lfg"). No question about ranked parties reaches the site. Figures are in GUIDES.md.
+- EA Help's [How Apex Legends Ranked works](https://help.ea.com/en/articles/apex-legends/ranked/) (dated 3 November 2026 in Google's results, "Updated 4 weeks ago" on 2026-12-02), [game modes](https://help.ea.com/en/articles/apex-legends/game-modes/), [cross-play](https://help.ea.com/en/articles/apex-legends/add-friends-cross-play/), [Cross Progression](https://help.ea.com/en/articles/apex-legends/cross-progression/) and [play by the rules](https://help.ea.com/en/articles/apex-legends/play-by-the-rules/), read in Chrome and as full text with curl
+- EA's news posts on Ranked and matchmaking from November 2025 to November 2026, and every season's patch notes from Overclocked (Season 29) to Cipher (Season 31), full text with curl, every quote checked word for word. EA's news list has nothing newer than 5 November.
+- EA's [@ApexLiveComms](https://x.com/ApexLiveComms) on X, EA's account for live status and test announcements, which dates the 2026 tests. Its posts to 1 December 2026 and EA's forum Game Info Hub to 26 November were read in Chrome; neither has a Ranked or premade change since the Cipher notes.
+- Google's results pages and AI Overviews for "apex rank difference party", "apex ranked party restrictions" and "what ranks can play together apex", in Chrome on 2026-12-02, and the ranking pages opened
+- TeamTavern's posts, from the production backup of 5 November 2026
 
 ## Why this topic
 
 - **The pattern that works.** Guides that answer how a game's ranked mode treats friends rank at 4–8 within days.
-- **Autocomplete asks exactly this.** "apex rank difference" gives ten suggestions, among them "party", "queue", "tier difference", "max rank difference", "2 rank difference" and "max 2 rank difference". "apex ranked party" gives "restrictions", "rules" and "difference"; "apex ranked with friends" gives "cant play ranked with friends" and "who can i play with"; "apex ranked duo" gives ten, from "is there apex ranked duos" to "did apex remove ranked duos". "apex ranked solo queue" gives "test", "end date" and "diamond", and "can you play apex ranked with" gives "pc and console" and "crossplay".
-- **The ranking pages disagree, and most are out of date.** What they say for the party limit:
-  - one tier (pley.gg, May 2026), which was a test EA ended
-  - three ranks (an older copy of EA's own help page, still in results)
-  - three tiers (a Dot Esports article)
-  - one tier from Platinum (EA's Ranked Arenas post, for a mode Apex has removed)
-  - Masters and Predators limited to Diamond, which describes 2025's matchmaking tests, not a party rule
+- **Autocomplete asks exactly this.** "apex rank difference" gives ten suggestions, among them "party", "queue", "tier difference", "max rank difference", "2 rank difference", "max 2 rank difference", "ranked level difference" and "rank tier difference bug". "apex ranked party" gives "restrictions", "rules" and "difference"; "apex ranked with friends" gives "playing with friends", "queue with friends", "cant play ranked with friends" and "who can i play with"; "apex ranked duo" gives ten, from "is there apex ranked duos" to "did apex remove ranked duos" and "duo restrictions". "apex ranked solo queue" gives "test", "diamond", "end" and "end date"; "can you play apex ranked with" gives "pc and console" and "crossplay"; "what ranks can play together apex" gives a "2026" variant. Season 32 is already searched: "apex season 32 ranked changes", "did apex add emerald rank".
+- **The ranking pages are now mostly right.** On 2026-12-02, Google's AI Overview for all three queries gives the two-tier rule from EA's help page, and for "what ranks can play together apex" it gives a tier-by-tier list much like this brief's table. EA's help page ranks first or second. [LFCarry](https://lfcarry.com/guides/apex-legends-ranks) (updated 21 November) gives the rule, EA's example and that the 2026 tests ended; [BoostRoyal](https://boostroyal.com/apex-ranked-rules) ("last reviewed" 18 November) gives the rule, matching at the highest RP, and that premade squadmates count at the highest RP for Squad Tier. What's still wrong in the results:
+  - Fandom's Ranked Leagues page, in its snippets: "within three ranked tiers", and "Platinum tiers and above can now only party within one tier"
+  - Facebook's generated answers and group posts from May 2026: one tier, which was the test
+  - AM Boosting (May 2025): a Gold I "cannot team up with" Diamond II; the URL now answers 404
+  - a Steam discussion of June 2026, during the test: one tier
+  - Esports Tales (28 October 2026): "Ranking difference restrictions for 3 stack premades has been removed"
 
-  EA's help page, updated this month, says two tiers and gives an example. EA's 30 September post says neither 2026 test became permanent. No ranking page puts those two together.
-- **The year was confusing for players.** EA tested a one-tier limit and solo queue only for Diamond and up in Season 29, and dropped both on 30 September. A player who stopped in the summer may still think either one applies.
-- **A detail other pages miss:** a premade's RP counts as its highest player's for entry cost and Challenger or Goliath matches (Cipher patch notes). So a lower-ranked friend pays the higher player's stakes.
-- **Apex is a feed without a guide.** It had 7 active posts on 9 October (SUBREDDITS.md), and it's the biggest game in the catalogue with no guide of its own.
+  The old EA help URL (`help.ea.com/en/help/apex-legends/apex-legends/apex-legends-ranked-mode`) now redirects to the current page, so EA's own "three ranks" copy is gone. [pley.gg](https://pley.gg/apex-legends/respawn-restricts-apex-legends-ranked-premade-skill-gaps-in-new-matchmaking-test/) (19 May 2026) is news of the one-tier test, accurate for its date. No Dot Esports page giving three tiers turned up; Dot Esports' [interview with Respawn](https://dotesports.com/apex-legends/news/respawn-entertainment-interview-ranked-changes-roadmap-scott-rudi-apex-legends) (9 November) says nothing about premades.
+
+  So the rule alone is no longer the edge it looked like on 28 November. What the pages that rank don't have: what queueing with a higher friend costs the lower one, the tests with their dates, and the platform question. After Season 32 they'll all be out of date at once.
+- **The year was confusing for players.** EA tested a one-tier limit from 19 May to 23 June and solo queue for Diamond and up from 30 June to 13 July, and on 30 September said neither would be kept. A player who stopped in the summer may still think either one applies.
+- **A detail other pages miss or get wrong:** a premade counts at its highest player's RP for matchmaking and for the Squad Tier that decides Challenger and Goliath matches, but each player's entry cost is set by their own rank. So a lower friend plays the higher friend's lobbies at their own entry cost, without the Challenger discount they'd get on their own.
+- **Apex is a feed without a guide.** It had 7 active posts on 9 October (SUBREDDITS.md) and 20 player posts updated in the 30 days before the 5 November backup. Since 2022, 1,145 of the site's 1,438 Apex player posts tick "Ranked".
 
 **Why not the ALGS.** The Challenger Circuit is a separate guide, best written once Year 7's rules are out, after the Championship in Sapporo (28–31 January 2027). This guide links the join guide's Apex section for it.
 
@@ -43,23 +49,24 @@ Prepared 2026-11-28. Evidence comes from:
 
 **Recommended**: `how-to-guide`, as the other ranked guides. The reader has just failed to queue with a friend, or wants to know before they try. What sets the guide apart:
 
-- the two-tier rule, from EA's current help page, with a table of who each tier can queue with
-- the 2026 tests, dated, and that neither stands
-- what queueing with a higher friend costs: the highest player's RP for matchmaking and entry cost
+- the two-tier rule, from EA's current help page, with a table of who each tier can queue with (Season 32's tiers, if written after it)
+- the 2026 tests, dated from EA's own posts, and that neither stands
+- what queueing with a higher friend costs: their lobbies, your own entry cost, no Challenger discount
 - separate ranks per platform, which decide which of a friend's two ranks counts
 
 ## Target keywords
 
-- **Primary:** apex ranked with friends, apex rank difference party, apex ranked party restrictions, apex max rank difference
+- **Primary:** apex ranked with friends, apex rank difference party, apex ranked party restrictions, what ranks can play together apex
 - **Secondary:**
-  - apex rank tier difference, apex 2 rank difference, apex max 2 rank difference, apex rank difference queue
-  - apex ranked party rules, apex ranked party difference, apex ranked restrictions
-  - apex cant play ranked with friends, can you play apex ranked with friends, apex ranked who can i play with
-  - is there apex ranked duos, can you play apex ranked duos, did apex remove ranked duos
-  - apex ranked solo queue, apex ranked solo queue test, apex ranked solo queue end date
+  - apex rank tier difference, apex max rank difference, apex 2 rank difference, apex max 2 rank difference, apex rank difference queue
+  - apex ranked party rules, apex ranked party difference, apex ranked restrictions, apex ranked queue restrictions
+  - apex cant play ranked with friends, can you play apex ranked with friends, apex ranked queue with friends, apex ranked who can i play with
+  - is there apex ranked duos, can you play apex ranked duos, did apex remove ranked duos, apex ranked duo restrictions
+  - apex ranked solo queue, apex ranked solo queue test, apex ranked solo queue end date, apex ranked solo queue diamond
   - apex ranked level requirement, what level to play apex ranked
-  - can you play ranked apex with pc and console, apex ranked crossplay
-  - apex ranked entry cost
+  - can you play ranked apex with pc and console, apex ranked crossplay, is apex ranked always crossplay
+  - apex ranked entry cost, apex goliath match
+  - after Season 32: apex season 32 ranked changes, apex emerald rank
 
 ## Search intent
 
@@ -73,32 +80,33 @@ Mostly a player whose matchmaking just failed with a friend, or who's about to t
 
 ## Meta description
 
-Apex ranked is trios. A premade squad must be within two tiers, plays at its best player's RP, and can queue at Diamond and above again: who you can play with.
+Apex ranked is trios. A premade squad must be within two tiers, is matched at its best player's RP, and can queue at Diamond and above again: who you can play with.
 
 (The final text gets checked for length against the siblings in `Guides.purs`.)
 
 ## TL;DR draft (In short)
 
-- Ranked is played in squads of three. You can queue alone or as a premade of two or three, and the game fills the empty places. EA's list of modes has no Ranked Duos.
+- Ranked is played in squads of three. You can queue alone or as a premade of two or three, and the game fills the empty places. There is no Ranked Duos.
 - Every player in a premade must be within two tiers of every other. A Bronze player can queue with Rookie, Bronze, Silver and Gold, but not Platinum or higher.
-- A premade is matched, and pays its entry cost, at its highest player's RP. A Gold player queueing with a Diamond friend plays and pays as Diamond.
-- In 2026, EA tested a one-tier limit and solo queue only for Diamond and above. On 30 September it said neither would be kept, so in Season 31 premades can queue at every rank.
+- A premade is matched at its highest player's RP. A Gold player queueing with a Diamond friend plays Diamond lobbies, still pays Gold's entry cost, and doesn't get the discount a Gold squad gets in a much higher lobby.
+- In 2026, EA tested a one-tier limit (19 May to 23 June) and solo queue for Diamond and above (30 June to 13 July). On 30 September it said neither would be kept.
 - Your rank is separate on each platform. Ranked needs Account Level 20.
 
 ## Information gain
 
-- The rule quoted from EA's current help page, with its example, turned into a full table: from each tier, who you can queue with. Rookie to Master, with Predator as the top of Master.
-- The 2026 tests, dated from EA's own posts: one tier and Diamond-and-up solo queue in Season 29 (8 June post), dropped on 30 September ("we are not making the one-tier restriction permanent"; "We are not rolling out the solo queue experiment as a permanent requirement").
-- From the Cipher patch notes: "all premade squadmates' RPs are treated as equal to the value of the highest squadmate's RP", for Squad Tier, which decides Challenger and Goliath matches. A non-premade teammate is counted at their own RP.
+- The rule quoted from EA's current help page, with its example, turned into a full table: from each tier, who you can queue with. Rookie to Master, with Predator as the top of Master. (Google's AI Overview now gives a similar list, so the table isn't the edge on its own.)
+- The 2026 tests, dated from EA's own posts: the one-tier limit live on 19 May "until the end of the split (June 23rd)"; solo queue announced for 9–23 June, postponed, and run from 30 June to 13 July "or until we have gathered enough data"; both dropped on 30 September ("we are not making the one-tier restriction permanent"; "We are not rolling out the solo queue experiment as a permanent requirement").
+- What a higher friend costs, put right: the help page matches a premade "using the highest RP value", and the Cipher patch notes count "all premade squadmates' RPs" at the highest one's for Squad Tier, which decides Challenger (−30%) and Goliath (+50%) matches. But "Match entry cost depends on the rank you're currently in", so each player pays their own tier's base cost. The lower friend plays harder lobbies and, matched at the higher RP, misses the Challenger discount. The lobby shows a "Matchmaking Tier" label, "the rank at which we are attempting to matchmake you" (Cipher).
+- Why premades are matched this way, in EA's own numbers (30 September): a premade duo with a solo wins 19% more often than three solos, a full premade 17% more often, and 85% of Masters squads are premade trios. Solo players are split by RP into thirds of a 60-player pool, one from each third to a squad. LFCarry already quotes the win rates; the squad-building rule is the new part.
 - Ranks are kept per platform (EA Help), so a friend who plays on both PC and console has two ranks, and only the platform's rank they're playing on matters. The last part is inferred, hedged.
 - The split reset table, which shows how two friends a tier apart at the end of split one can land a tier closer: Diamond II and I both reset to Platinum II.
-- What Season 32 changes (Iron, Emerald and Grandmaster, an Open League and a Pro-Am League), and that EA hasn't said how it affects premades.
+- What Season 32 changes (Iron, Emerald and Grandmaster, an Open League and a Pro-Am League), and what it does to premades, once EA says.
 
 ## Content outline
 
 ### Introduction (~110 words)
 
-Lead with the answer: a premade squad in Apex Ranked must be within two tiers, so Gold can queue with Silver to Diamond, and it plays at its best player's RP. EA's 2026 tests of a one-tier limit and of solo queue for Diamond and up are over. Then "This guide is for …", "It covers …", and the link to every game's team format.
+Lead with the answer: a premade squad in Apex Ranked must be within two tiers, so Gold can queue with Silver to Diamond, and it's matched at its best player's RP. EA's 2026 tests of a one-tier limit and of solo queue for Diamond and up are over. Then "This guide is for …", "It covers …", and the link to every game's team format.
 
 ### In short
 
@@ -106,7 +114,7 @@ As above.
 
 ### H2: Squad size and who can play Ranked
 
-Cover image. Ranked is Core Apex: squads of three, 20 squads to a match (EA Help's scoring section: "out of the 20 teams"). Queue alone, or as a premade of two or three, and the game fills the empty places with players who queued alone. EA's list of modes has no Ranked Duos: Duos exists only as an unranked mode. Every player needs Account Level 20. The Ranked Roadmap (20 October) removed the Road to Ranked challenges and moved access "back to only requiring Account Level 20", and says EA may still change the level.
+Cover image. Ranked is a Core mode: squads of three, 20 squads to a match (EA Help's scoring section: "out of the 20 teams"). Queue alone, or as a premade of two or three, and the game fills the empty places with players who queued alone. EA's list of modes has no Ranked Duos; Duos is an unranked mode (EA's posts of November 2025 and June 2026 both name it). Every player needs Account Level 20. The Ranked Roadmap (20 October) removed the Road to Ranked challenges and moved access "back to only requiring Account Level 20", and says EA "will continue to explore the specific level threshold".
 
 ### H2: How far apart a premade can be
 
@@ -126,132 +134,119 @@ The guide's one table: each tier, the tiers it can queue with.
 
 The Bronze row is EA's own example; the rest applies the same rule. Predator is a title within Master, "the top 750 players per platform in the Master rank", so the guide treats it as Master. Hedge that EA's example covers only Bronze. In a trio the rule applies to every pair, so the lowest and highest must be within two tiers.
 
-Then the tests: in Season 29 EA tested a one-tier limit ("we limited squad-ups to 1 tier above or below your rank, instead of 2") and solo queue for Diamond and above ("If you're Diamond or higher, you won't be able to squad up as a premade in Ranked"), from its 8 June post. On 30 September it said it wasn't making either one permanent. The post names the standing rule too: the one-tier limit wasn't worth it for "everyone else who was used to playing with friends within two rank tiers from them". It also says "That does not mean solo queue experiments are dead", and that what it carries forward is the aim "without taking away your ability to play with your friends". The help page warns that "Matchmaking rules can change during temporary tests", so the guide says to check the latest patch notes when a queue fails unexpectedly.
+Then the tests: a one-tier limit from 19 May to 23 June ("Players can only join premade squads containing squadmates with a differential of ONE Ranked tier (down from two)", @ApexLiveComms), and solo queue for Diamond and above from 30 June to 13 July ("players ranked Diamond or higher will be unable to matchmake as premade squad in into Ranked"). On 30 September EA said it wasn't making either one permanent. The post names the standing rule too: the one-tier limit wasn't worth it for "everyone else who was used to playing with friends within two rank tiers from them". It also says "That does not mean solo queue experiments are dead", and that what it carries forward is the aim "without taking away your ability to play with your friends". The help page warns that "Matchmaking rules can change during temporary tests", so the guide says to check EA's latest notes when a queue fails unexpectedly.
 
-### H2: Your premade plays at its best player's rank
+### H2: What playing with a higher friend costs
 
-The help page: "You'll be matched against other squads using the highest RP value in your premade squad." The Cipher patch notes add the cost: Squad Tier is the average of the squad's RP, but premade squadmates count as the highest one's RP. A non-premade teammate counts at their own. Squad Tier against the lobby's median decides the match type. Two or more tiers below the median is a Challenger match, which costs 30% less. Two or more tiers above is a Goliath match, which costs 50% more. Entry costs from the help page: Rookie 0, Bronze 10, Silver 20, Gold 38, Platinum 48, Diamond 65, Master and Predator 90 RP. Each player still scores their own RP from placement, kills, assists and participations, so a lower friend can still climb, but plays harder lobbies to do it. Demotion protection's three shields apply to each player.
+The help page: "You'll be matched against other squads using the highest RP value in your premade squad." The lobby's Matchmaking Tier label shows the rank the game is matching the squad at. The Cipher patch notes then compare squads: Squad Tier is the average of the squad's RP, but premade squadmates count as the highest one's RP, and a non-premade teammate counts at their own. Squad Tier against the Lobby Tier, the median of all Squad Tiers, decides the match type: two or more tiers below is a Challenger match, which costs 30% less; two or more tiers above is a Goliath match, which costs 50% more. The base entry cost is each player's own rank's, from the help page: Rookie 0, Bronze 10, Silver 20, Gold 38, Platinum 48, Diamond 65, Master and Predator 90 RP. So a lower friend plays the higher friend's lobbies at their own cost, and since the squad counts at the higher RP, rarely as a Challenger. Each player scores their own RP from placement, kills, assists and participations, so a lower friend can still climb, but plays harder lobbies to do it. Demotion protection's three shields apply to each player.
+
+From Season 32 the scoring changes: entry cost rises by division, kills count for the whole team, and assists and participations go (Ranked Roadmap). The guide gives Season 31's scoring only if written before Season 32.
 
 ### H2: Splits, resets and staying within two tiers
 
-Ranks reset twice a season, at its start and at split two. At a season's start each player is placed by their hidden Ranked skill, so two friends who finished together can start further apart. The split two reset table, from the help page, brings Diamond and Master down into Platinum, which can bring a squad back within two tiers. Season 31 began on 3 November. EA hasn't published split two's date; it shouldn't be guessed.
+Ranks reset twice a season, at its start and at split two. At a season's start each player is placed by their hidden Ranked skill, so two friends who finished together can start further apart. The split two reset table, from the help page, brings Diamond and Master down into Platinum, which can bring a squad back within two tiers. Season 31 began on 3 November. EA hasn't published split two's date; Season 29's began seven weeks in (23 June) and Season 30's six weeks in (15 September), but the guide doesn't guess.
 
-Season 32, "in early 2027", replaces Rookie with Iron, "treated like a standard rank for all players", adds Emerald between Platinum and Diamond as "the new threshold between Open and Pro-Am Leagues", and adds Grandmaster at the top, with Predator going to the top 750 of Grandmaster at the season's end. The roadmap says nothing about premades, and calls itself not "everything". If two tiers still holds, Emerald means a Platinum player reaches Diamond but no longer Master, but the guide doesn't say so before EA does. It says Season 32 changes the ranks, that EA hasn't said what it does to premades, and that the guide will be updated then.
+Season 32, "in early 2027", replaces Rookie with Iron, "treated like a standard rank for all players", adds Emerald between Platinum and Diamond as "the new threshold between Open and Pro-Am Leagues", and adds Grandmaster at the top, with Predator going to the top 750 of Grandmaster at the season's end. The Pro-Am League is Diamond, Masters and Grandmasters, and Masters gains four divisions. The roadmap says nothing about premades, and calls itself not "everything". If two tiers still holds, Emerald means a Platinum player reaches Diamond but no longer Master; the guide says so only once EA's Season 32 notes confirm the rule.
 
 ### H2: Platforms and crossplay
 
 - Ranked progress is kept per platform: "you could be Bronze rank on one platform but Gold on another"; PS4 and PS5 count as one platform. Two friends compare the ranks on the platforms they'll play on.
 - Crossplay is on by default on every platform. A console player can turn it off, and then plays only with players on the same platform who have also turned it off. A PC player can't turn it off.
-- A console player who parties with a PC player plays in PC lobbies. The only source found is a Respawn engineer's TikTok in 2020, before crossplay launched, quoted by [GamesRadar](https://www.gamesradar.com/you-will-only-be-in-pc-crossplay-lobbies-if-you-have-a-pc-player-on-your-team-says-apex-legends-dev): "You will only be in PC crossplay lobbies if you have a PC player on your team." EA's Season 6 post that search results cite now answers 404. Without a current EA source, the guide gives it as how Respawn described crossplay at launch, or leaves it out.
-- Ranked Ladders need crossplay on.
+- Which lobbies a mixed PC and console premade gets is left out. The only statement is a Respawn engineer's in 2020, before crossplay launched ([GamesRadar](https://www.gamesradar.com/you-will-only-be-in-pc-crossplay-lobbies-if-you-have-a-pc-player-on-your-team-says-apex-legends-dev), 25 July 2020: "You will only be in PC crossplay lobbies if you have a PC player on your team"). EA's own test of 7 October to 3 November 2026 made "cross-play … the default option for all players, on all consoles in the US-West servers", which suggests console players aren't always matched across platforms, but EA hasn't said how lobbies mix platforms.
+- Ranked Ladders need crossplay on. EA ends weekly Ladders with Season 32.
 
 ### H2: Who you queue with matters
 
-EA's rules: "Intentionally partying up with cheaters in matches to boost your rank … counts as cheating", and partying with confirmed cheaters "for multiple matches in a period of time" can get you banned. Queue with people you know. This answers the boosting questions the two-tier rule exists for: EA says the rule is there "to prevent boosting".
+EA's rules: "Intentionally partying up with cheaters in matches to boost your rank or help complete challenges counts as cheating", and partying with confirmed cheaters "for multiple matches in a period of time" can get you banned. Queue with people you know. This answers the boosting questions the two-tier rule exists for: EA says the rule is there "to prevent boosting".
 
 ### H2: Finding a squad in range
 
-Recruit within two tiers of everyone, with a tier to spare, since a reset or a bad week moves ranks. Roles: the seed's Fragger and Support, and whether you can lead. Say which you play. Platform: a squad of console players who want console lobbies has to be all on console. **Post on TeamTavern:** pick your "Rank" (divisions included, "Gold II"), your "Role", "In-game leader" if you call, your "Platform", "Ranked" under "Looking for", and your EA ID, plus Discord, Steam, PSN, Xbox gamertag or Nintendo friend code as fits. A group post gives a rank range, and a range more than two tiers wide can't queue as one premade. Feed link: `[Apex Legends players and groups on TeamTavern](/games/apex-legends)`. Post counts from the production copy go here if they say something (see Adding TeamTavern's data).
+Recruit within two tiers of everyone, with a tier to spare, since a reset or a bad week moves ranks. Roles: the seed's Fragger and Support, and whether you can lead. Say which you play. Platform: say yours; about half of the site's Apex player posts are on console. **Post on TeamTavern:** pick your "Rank" (divisions included, "Gold II"), your "Role", "In-game leader" if you call, your "Platform", "Ranked" under "Looking for", and your EA ID, plus Discord, Steam, PSN, Xbox gamertag or Nintendo friend code as fits. A group post gives a rank range, and a range more than two tiers wide can't queue as one premade; 9 of the 108 Apex group posts that give a range ask for one (backup of 5 November 2026). Feed link: `[Apex Legends players and groups on TeamTavern](/games/apex-legends)`.
 
 ### FAQ (6)
 
 - **What is the rank difference limit in Apex ranked?** Two tiers, from every squadmate to every other, whatever the division.
-- **Can Diamond players play ranked with friends in Apex?** Yes. Solo queue for Diamond and above was a two-week test in Season 29, and EA said on 30 September it wasn't keeping it.
+- **Can Diamond players play ranked with friends in Apex?** Yes. Solo queue for Diamond and above was a test from 30 June to 13 July 2026, and EA said on 30 September it wasn't keeping it.
 - **Is there ranked duos in Apex?** No. Ranked is trios. A duo can queue as a premade of two, and the game adds a third.
 - **Why can't I play ranked with my friend in Apex?** More than two tiers apart, under Level 20, or the ranks on the platforms you're playing on are further apart than the ones you compared.
-- **Can you play Apex ranked with PC and console friends?** Yes, with crossplay on, in PC lobbies (hedged per the section above).
-- **Does playing with a higher-ranked friend cost more RP?** The premade is matched and charged at its highest player's RP, so yes: you pay their tier's entry cost, more in a Goliath match.
+- **Can you play Apex ranked with PC and console friends?** Yes, with crossplay on, which it is by default. Your ranks are separate on each platform.
+- **Does playing with a higher-ranked friend cost more RP?** Your entry cost is still your own rank's, but your premade is matched at your friend's RP, so you play harder lobbies and rarely get the Challenger discount.
 
 ### Conclusion: Find your trio (~90 words)
 
-Three or four bullets: within two tiers of each other; a premade plays and pays at its best player's rank; ranks are per platform; queue with people you trust. Then the call to post and the feed link. The official Apex Legends Discord, if EA runs one; check before writing, and name it only if it's EA's.
+Three or four bullets: within two tiers of each other; a premade plays at its best player's rank; ranks are per platform; queue with people you trust. Then the call to post and the feed link. The Discord server at `discord.gg/apexlegends` calls itself "Official community run, developer supported", and EA's pages don't link it; the user counts it as the game's official Discord, so the section names it.
 
 ## Facts, with sources
 
+EA's news posts answer at `https://www.ea.com/games/apex-legends/apex-legends/news/<slug>`; the shorter `/games/apex-legends/news/<slug>` redirects there. Every link below answered 200 on 2026-12-02.
+
 | Fact | Source | Date |
 |---|---|---|
-| "You need to be at least Level 20 to play." | [How Apex Legends Ranked works](https://help.ea.com/en/articles/apex-legends/ranked/) | updated early Nov 2026 |
+| "You need to be at least Level 20 to play." | [How Apex Legends Ranked works](https://help.ea.com/en/articles/apex-legends/ranked/) | 3 Nov 2026 |
 | "All players in a premade Ranked squad have to be within two ranks of each other. If they aren't, matchmaking will fail. This happens to prevent boosting and help keep the competition fair." | same | same |
 | "Rank restrictions apply to all premade squads, including Duos and Trios. You'll be matched against other squads using the highest RP value in your premade squad." | same | same |
 | "A Bronze player can play with Rookie, Bronze, Silver, and Gold players, but can't play with anyone ranked Platinum or higher." "Matchmaking rules can change during temporary tests." | same | same |
+| "Matchmaking is based on your current Ranked Points (RP)." | same | same |
 | Ranks Rookie to Master; "Apex Predators are the top 750 players per platform in the Master rank." Four divisions per rank. | same | same |
 | Ranked progress per platform: "you could be Bronze rank on one platform but Gold on another"; PS4 and PS5 one platform | same | same |
-| Entry cost: Rookie 0, Bronze 10, Silver 20, Gold 38, Platinum 48, Diamond 65, Master/Predator 90 RP; Challenger two tiers below the median pays less, Goliath two above pays more | same | same |
-| Resets "twice per Season"; split two reset table (Diamond II and I to Platinum II 10,000 RP; Master and above to Platinum I 11,000 RP, and so on) | same | same |
+| "Match entry cost depends on the rank you're currently in"; Rookie 0, Bronze 10, Silver 20, Gold 38, Platinum 48, Diamond 65, Master/Predator 90 RP; two tiers below the median "pay less", above "pay more" | same | same |
+| Resets "twice per Season"; split two reset table (Diamond II and I to Platinum II 10000 RP; Master and above to Platinum I 11000 RP, and so on) | same | same |
 | Season start placed by hidden Ranked skill; new players by Unranked Trios skill | same | same |
 | Ranked Ladders: "You must have cross-play turned on", "with or without a squad" | same | same |
 | "out of the 20 teams that entered the game" | same | same |
-| Ranked and Unranked are Core modes; no Ranked Duos listed | [Every Apex Legends game mode](https://help.ea.com/en/articles/apex-legends/game-modes/) | updated about Apr 2026 |
-| Crossplay on all platforms, on by default; "You can't turn cross-play off if you play on PC"; disabled, "you'll only be able to play with other players on the same platform as you who've also disabled cross-play" | [How to add friends for cross-play](https://help.ea.com/en/articles/apex-legends/add-friends-cross-play/) | updated about Aug 2026 |
-| "Intentionally partying up with cheaters … counts as cheating"; repeated partying with confirmed cheaters may bring a ban | [Play by the rules](https://help.ea.com/en/articles/apex-legends/play-by-the-rules/) | updated about Aug 2026 |
-| Squad Tier "calculated from the average RP of each squadmate"; "all premade squadmates' RPs are treated as equal to the value of the highest squadmate's RP within their premade group"; "A player who is not a part of your premade will have no RP adjustment"; Challenger −30%, Goliath +50% at 2+ tiers from the Lobby Tier; "Season 31 begins on November 3rd" | [Cipher Patch Notes](https://www.ea.com/games/apex-legends/news/cipher-patch-notes) | 2026-11-02 |
-| Road to Ranked removed, "access to Ranked will move back to only requiring Account Level 20"; Season 32 "in early 2027": Iron, Emerald, Grandmaster, Open League and Pro-Am League (Diamond, Masters, Grandmaster) | [Ranked Roadmap](https://www.ea.com/games/apex-legends/news/ranked-roadmap-31-32) | 2026-10-20 |
-| Test: "we limited squad-ups to 1 tier above or below your rank, instead of 2"; "Later on in Season 29, in all regions, Ranked will be solo-queue only for all players Diamond and above", a two-week window | [Matchmaking Tests Update](https://www.ea.com/games/apex-legends/news/overclocked-matchmaking-update) | 2026-06-08 |
-| "we are not making the one-tier restriction permanent"; players were "used to playing with friends within two rank tiers from them"; "We are not rolling out the solo queue experiment as a permanent requirement for high-skill lobbies"; "That does not mean solo queue experiments are dead" | [Breaking Down Matchmaking Test Results](https://www.ea.com/games/apex-legends/news/matchmaking-test-results) | 2026-09-30 |
-| Masters matched only with Masters and Diamond for about two weeks at the end of Season 26 Split 2 (a matchmaking test, not a party rule); "not split out premades and solo queuers" | [Matchmaking Test Update](https://www.ea.com/games/apex-legends/apex-legends/news/amped-matchmaking-update) | 2025-11-26 |
-
-| "You will only be in PC crossplay lobbies if you have a PC player on your team," a Respawn engineer, on TikTok | [GamesRadar](https://www.gamesradar.com/you-will-only-be-in-pc-crossplay-lobbies-if-you-have-a-pc-player-on-your-team-says-apex-legends-dev) | 2020 |
+| Ranked and Unranked are Core modes; no Ranked Duos listed | [Every Apex Legends game mode](https://help.ea.com/en/articles/apex-legends/game-modes/) | about May 2026 |
+| "Cross-play is turned on automatically"; "You can't turn cross-play off if you play on PC"; disabled, "you'll only be able to play with players on the same platform who have also disabled cross-play" | [How to add friends for cross-play](https://help.ea.com/en/articles/apex-legends/add-friends-cross-play/) | updated 2 Dec 2026 |
+| "Intentionally partying up with cheaters in matches to boost your rank or help complete challenges counts as cheating"; partying with confirmed cheaters "for multiple matches in a period of time" may bring a ban | [Play by the rules](https://help.ea.com/en/articles/apex-legends/play-by-the-rules/) | about Sep 2026 |
+| Squad Tier "calculated from the average RP of each squadmate, though all premade squadmates' RPs are treated as equal to the value of the highest squadmate's RP within their premade group"; "A player who is not a part of your premade will have no RP adjustment"; Challenger −30% and Goliath +50% at 2+ tiers from the Lobby Tier, "the median of all Squad Tiers"; lobby label for "your Matchmaking Tier, the rank at which we are attempting to matchmake you"; "Season 31 begins on November 3rd"; Ladders listed to 13 December, "coming later this split" | [Cipher Patch Notes](https://www.ea.com/games/apex-legends/apex-legends/news/cipher-patch-notes) | 2026-11-02 |
+| The notes' "Standard Match" image: Squad Tier Platinum, Lobby Tier Platinum, a Diamond III player in the first slot, "ENTRY COST: 65 RP". Its alt text calls it a Platinum match; 65 RP is Diamond's own cost, so it agrees with the help page's table. | same | same |
+| Road to Ranked removed, "access to Ranked will move back to only requiring Account Level 20"; Season 32 "in early 2027": Iron, Emerald, Grandmaster, Open League and Pro-Am League (Diamond, Masters, Grandmasters); entry cost by division; team kills, assists and participations removed; "Weekly Ladders are going away as of S32" | [Ranked Roadmap](https://www.ea.com/games/apex-legends/apex-legends/news/ranked-roadmap-31-32) | 2026-10-20 |
+| One-tier test announced for "tomorrow, May 19th, at 10am PT"; live that evening: "Players can only join premade squads containing squadmates with a differential of ONE Ranked tier (down from two)", "until the end of the split (June 23rd)" | [@ApexLiveComms](https://x.com/ApexLiveComms/status/2056425457906819175), [and](https://x.com/ApexLiveComms/status/2056881179257983214) | 2026-05-18, 05-19 |
+| Solo queue announced "From June 9th to June 23rd"; postponed ("Test Date Change", 8 June); "will start on June 30th at 10am PT and run until July 13th, or until we have gathered enough data" | [@ApexLiveComms](https://x.com/ApexLiveComms/status/2057226332136976524), [and](https://x.com/ApexLiveComms/status/2069828223748419969) | 2026-05-20, 06-24 |
+| "we limited squad-ups to 1 tier above or below your rank, instead of 2"; "Later on in Season 29, in all regions, Ranked will be solo-queue only for all players Diamond and above", "a two-week window" | [Matchmaking Tests Update](https://www.ea.com/games/apex-legends/apex-legends/news/overclocked-matchmaking-update) | 2026-06-08 |
+| Season 29 split two began 23 June; Season 30 began 4 August, its split two 15 September | [Overclocked Midseason](https://www.ea.com/games/apex-legends/apex-legends/news/overclocked-midseason-patch-notes), [Marked](https://www.ea.com/games/apex-legends/apex-legends/news/marked-patch-notes), [Marked Midseason](https://www.ea.com/games/apex-legends/apex-legends/news/marked-midseason-patch-notes) patch notes | 2026 |
+| "In Season 29, we ran two matchmaking tests — 1-Tier Premade Restrictions and Diamond+ Solo-Queue-Only" | [Marked Patch Notes](https://www.ea.com/games/apex-legends/apex-legends/news/marked-patch-notes) | 2026-08-03 |
+| "we are not making the one-tier restriction permanent"; players were "used to playing with friends within two rank tiers from them"; "We are not rolling out the solo queue experiment as a permanent requirement for high-skill lobbies. That does not mean solo queue experiments are dead."; premade duo plus solo wins "19% more often", full premade "17% more often", "85% of Masters squads are premade three-stacks"; the matchmaker "pulls 60 available players of similar RP into a lobby, sorts everyone by RP, and splits that list into thirds. Each squad gets one player from the top third, one from the middle, and one from the bottom." | [Breaking Down Matchmaking Test Results](https://www.ea.com/games/apex-legends/apex-legends/news/matchmaking-test-results) | 2026-09-30 |
+| Cross-play test: "enabling cross-play as the default option for all players, on all consoles in the US-West servers", 7 October "until the season ends on November 3rd" | [@ApexLiveComms](https://x.com/ApexLiveComms/status/2107521385044345108) | 2026-10-06 |
+| Masters matched only with Masters and Diamond for "just under two weeks at the end of Split 2" (a matchmaking test, not a party rule); "we are currently choosing to not split out premades and solo queuers"; a section on Duos BR | [Matchmaking Test Update](https://www.ea.com/games/apex-legends/apex-legends/news/amped-matchmaking-update) | 2025-11-26 |
+| "You will only be in PC crossplay lobbies if you have a PC player on your team," a Respawn engineer, on TikTok | [GamesRadar](https://www.gamesradar.com/you-will-only-be-in-pc-crossplay-lobbies-if-you-have-a-pc-player-on-your-team-says-apex-legends-dev) | 2020-07-25 |
 
 ## Unconfirmed, kept out or hedged
 
-- **The table beyond Bronze.** EA gives one example. The other rows apply its stated rule; hedge with one sentence, and check any row a reader reports wrong.
+- **The table beyond Bronze.** EA gives one example. The other rows apply its stated rule; hedge with one sentence.
 - **Whether Predator counts as its own tier** for the party check. EA calls it a title within Master; the table treats it so. Hedged.
 - **Which rank counts for a player who plays on two platforms.** Ranks are per platform; that the check uses the rank of the platform being played on is inferred. Hedged.
-- **Console players in PC lobbies.** From a 2020 statement only; no current EA page says it for Ranked. Hedged as how Respawn described crossplay at launch, or left out.
-- **Pages behind forums.ea.com's bot check,** among them the Season 26 matchmaking test post. Its ea.com counterparts were read; nothing in the brief rests on a forum-only page.
-- **Split two's date in Season 31.** Not published. Not stated.
-- **Season 32's effect on premades.** Not announced. The guide says so and names the recheck.
-- **The 2020 claim of "three ranks".** Out of date; mentioned only as what older pages say, without a link, if at all.
+- **Which lobbies a mixed PC and console premade gets.** Only the 2020 statement, and EA's October 2026 test suggests console matchmaking has changed since. Left out.
+- **When the one-tier test actually ended.** Announced to run to 23 June; no post says it ended early or ran on. The guide gives the announced dates.
+- **Split two's date in Season 31.** Not published by 2 December. Not stated.
+- **Season 32's effect on premades.** Not announced. The guide waits for it, or says so and names the recheck.
 - **Abandon penalties for a party.** Not researched; left out.
 
-## Not checked in this session
+## What needs the game client
 
-This brief was prepared in a cloud session, without GUIDES.md, the production data or a browser that could pass EA's bot checks. To check on a computer before the guide is written:
+Everything else was checked on 2026-12-02. These need someone in the game:
 
-**Evidence the workflow asks for**
-
-- **GUIDES.md.** Its Search Console notes for Apex, and whether this topic or another Apex topic was already weighed. Neither the repo nor Drive holds it; Drive's copy of the planning folder is from 9 October and has no GUIDES.md.
-- **The Google results page and AI Overview** for "apex rank difference party" and "apex ranked party restrictions". Only a search API's results were seen, not Google's page, so what the top results and the AI Overview say is unchecked. In particular, whether EA's older help copy with "three ranks" still ranks, and where.
-- **Autocomplete** came from `suggestqueries.google.com` with `hl=en&gl=us`, not from the planning folder's suggest script, so it may differ from earlier briefs' method.
-- **The pages that are wrong** weren't opened, only seen in search snippets: pley.gg's one-tier article (May 2026), the Dot Esports article giving three tiers (date unknown), and the old EA help URL `help.ea.com/en/help/apex-legends/apex-legends/apex-legends-ranked-mode`. Open each before the guide describes what other pages say, or say it without naming them.
-- **TeamTavern's posts.** No backup was available. The counts under "Adding TeamTavern's data" are all still to do.
-
-**Facts to confirm in the game or in a browser**
-
-- **That premades work as the help page says today.** The two-tier rule comes from the help page ("Updated 3 weeks ago" on 2026-11-28) and the 30 September post. Neither test was checked in the client. Queue with a friend two tiers apart, and one three apart, if possible.
-- **Every row of the tier table but Bronze's.** EA's example covers Bronze only. Check at least Rookie (does Rookie count as a tier for the rule?), Platinum with Master, and Predator (its own tier, or Master?).
-- **Which rank counts for a player with ranks on two platforms.** Inferred to be the rank on the platform they're playing on.
-- **No Ranked Duos.** Inferred from EA's list of modes, which has none. The help page's "including Duos and Trios" is read as premades of two and three, not as a Ranked Duos mode. Confirm in the mode selector.
-- **Level 20.** The help page says it, and the roadmap says access "will move back" to Level 20. Confirm that Road to Ranked is gone in Season 31's client.
-- **Entry costs.** The help page gives Platinum 48 and Diamond 65 RP. A fetch tool's summary said an image caption in the Cipher patch notes shows a 65 RP Platinum example. Look at that image: if it says Platinum 65, the help page or the caption is out of date.
-- **Console players in a PC player's party.** The only source is a 2020 TikTok quoted by GamesRadar. Look for a current EA statement, or check in the game which lobby a mixed party gets.
-- **Season 31's split two date.** Not published when this was written.
-- **When Season 29's tests ran.** The 8 June post puts solo queue "later on in Season 29" for "a two-week window"; the exact dates weren't found.
-- **That Ranked Arenas is gone.** Taken from the seed file's comment, not sourced this session. It matters only if the guide says why the Arenas one-tier rule no longer applies.
-- **The help subpages' update dates** (game modes, cross-play, Cross Progression, play by the rules) are approximate, worked out from "Updated N months ago".
-- **forums.ea.com.** Its bot check stopped both WebFetch and Chromium. Nothing in the brief rests on a forum-only page, but the Season 26 matchmaking test post was not read.
-- **An official Apex Legends Discord.** Not checked. Name one in the closing section only if EA runs it.
-- **Abandon and leaver penalties for a premade.** Not researched.
-
-**Quotes**
-
-Every quote from ea.com was checked against the full text fetched with curl. The help.ea.com quotes come from the page fetched with curl on 2026-11-28. None of them was read in a browser; a browser check of the help page's "Can't join friend's party?" section is worth doing, since that section is the guide's foundation.
+- **The rule today.** Queue a premade two tiers apart (should work) and three apart (should fail), and note the message the game shows.
+- **The edges of the table.** Rookie with Silver and with Gold; Platinum with Master; Diamond with Predator.
+- **Entry cost in a mixed premade.** In a Gold and Diamond premade, the Gold player's entry cost on the Waiting for Players screen should be Gold's 38 RP, not Diamond's 65; and the lobby's Matchmaking Tier label.
+- **No Ranked Duos** in the mode selector, and Level 20 with no Road to Ranked challenges.
+- **A PC and console premade:** whether it can queue Ranked, and which lobby it lands in.
 
 ## Adding TeamTavern's data
 
-The production backup and the cluster's `team_tavern` copy aren't in this cloud session. Before writing, restore the latest backup the user provides and count:
+From the production backup of 5 November 2026, restored into a scratch database:
 
-- Apex player and group posts that tick "Ranked"
-- group posts with a rank range wider than two tiers, which couldn't queue as one premade
-- the platform split, if it says something about crossplay
+- 1,145 of 1,438 Apex player posts and 94 of 126 group posts tick "Ranked" (all posts since 2022). Worth a line: ranked is what the site's Apex players come for.
+- 108 group posts give a rank range; 73 ask for a single tier, and 9 span more than two tiers, which no premade can queue as one squad. Worth a line in the recruiting section.
+- Platforms of player posts: PC 718, PlayStation 527, Xbox 175, Switch 20. About half are on console, which backs the platform section.
+- Ranks of player posts: Diamond and above 285 of 1,167 (Diamond 223, Master 56, Apex Predator 6). Not worth a line.
 
-Use the numbers only if they say something; otherwise leave the section's data line out.
+Rerun the counts on the latest backup before writing; the queries are `%LOCALAPPDATA%\Temp\apex\posts.sql` and `ranges.sql`.
 
 ## Internal links
 
 - Opening paragraph: every game's team format, `/guides/join-an-esports-team#your-games-team-format`
 - The closing section: the join guide's Apex section, for the Challenger Circuit (`/guides/join-an-esports-team#apex-legends`)
-- **Join guide:** the Apex H3 gains the ranked sentence the siblings have: "Most trios start in Ranked, where a premade of two or three must be within two tiers and plays at its best player's rank. [Apex Legends squad size, party size and playing ranked with friends](/guides/apex-legends-ranked-with-friends) covers who can queue together and how to find a squad in range." Its `updated` moves.
+- **Join guide:** the Apex H3 gains the ranked sentence the siblings have: "Most trios start in Ranked, where a premade of two or three must be within two tiers and is matched at its best player's rank. [Apex Legends squad size, party size and playing ranked with friends](/guides/apex-legends-ranked-with-friends) covers who can queue together and how to find a squad in range." Its `updated` moves.
 - **Make guide:** no change. It doesn't link the ranked guides, and its Apex row is the Challenger Circuit's.
 
 ## Trust signals and schema
@@ -262,9 +257,9 @@ Organisation as author, Article JSON-LD as the siblings have, `games` naming `ap
 
 Recheck when:
 
-- Season 32 arrives in early 2027, with its new ranks and leagues. This is the near-certain refresh: the table's tiers change, and possibly the premade rule.
-- EA posts another matchmaking test, especially solo queue at the top ranks
-- the help page's "Can't join friend's party?" section changes
+- Season 32 arrives in early 2027, with its new ranks and leagues: the table's tiers change, the scoring paragraph changes, and possibly the premade rule
+- @ApexLiveComms announces another Ranked test, especially solo queue at the top ranks
+- the help page's "Why can't I join a friend's party?" section changes
 
 ## Implementation
 
