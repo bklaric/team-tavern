@@ -60,8 +60,8 @@ cards =
       , body:
         [ HH.p_
             [ HH.text $ "A free-entry 5v5 tournament on NA servers with a $1,500 prize pool. "
-                <> "Instead of a bracket, you scout and challenge your own opponents, "
-                <> "on Saturday, December 5, from 10 am to midnight EST."
+                <> "Instead of a bracket, you scout and challenge your own opponents. "
+                <> "Play runs on Saturday, December 5, from 10 am to midnight EST."
             ]
         , HH.p [ HS.class_ "featured-note" ]
             [ HH.text $ "Rosters of 5 starters and up to 2 subs lock on Friday, December 4, at 11:59 pm EST. "
